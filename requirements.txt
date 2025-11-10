@@ -1,0 +1,14 @@
+# Core web framework
+fastapi==0.115.0
+
+# ASGI server (menjalankan FastAPI)
+uvicorn[standard]==0.31.0
+
+# Cryptography library untuk AES-GCM encryption/decryption
+cryptography==43.0.1
+
+# Multipart form-data support (mis. untuk menerima upload file / form)
+python-multipart==0.0.20
+
+# (Opsional) type validation & schema model
+pydantic==2.9.2
